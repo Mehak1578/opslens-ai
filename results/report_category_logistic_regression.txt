@@ -1,0 +1,12 @@
+Logistic Regression - category
+
+              precision    recall  f1-score   support
+
+        Auth       0.83      0.84      0.83        81
+    Database       0.97      0.87      0.92        78
+     Network       0.87      0.89      0.88        80
+          UI       0.88      0.94      0.91        78
+
+    accuracy                           0.88       317
+   macro avg       0.89      0.88      0.88       317
+weighted avg       0.89      0.88      0.88       317

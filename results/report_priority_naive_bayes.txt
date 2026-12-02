@@ -1,0 +1,12 @@
+Naive Bayes - priority
+
+              precision    recall  f1-score   support
+
+          P1       0.79      0.84      0.82        69
+          P2       0.81      0.84      0.82        92
+          P3       0.83      0.75      0.78        95
+          P4       0.83      0.85      0.84        61
+
+    accuracy                           0.81       317
+   macro avg       0.81      0.82      0.82       317
+weighted avg       0.81      0.81      0.81       317

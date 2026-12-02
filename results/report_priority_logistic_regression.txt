@@ -1,0 +1,12 @@
+Logistic Regression - priority
+
+              precision    recall  f1-score   support
+
+          P1       0.94      0.97      0.96        69
+          P2       0.91      0.92      0.92        92
+          P3       0.91      0.92      0.91        95
+          P4       0.96      0.90      0.93        61
+
+    accuracy                           0.93       317
+   macro avg       0.93      0.93      0.93       317
+weighted avg       0.93      0.93      0.93       317

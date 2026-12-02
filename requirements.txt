@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+nltk
+matplotlib
+seaborn
+joblib
+streamlit
+python-dotenv
+groq
+huggingface_hub
